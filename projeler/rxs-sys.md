@@ -2,6 +2,10 @@
 
 # RXS Systems
 
+[Görev panosunun canlı demosunu aç](https://rxs-systems-demo.vercel.app/)
+
+Bu ayrı demoda örnek verilerle çalışma alanını değiştirebilir, görev ekleyebilir ve ilerlemeyi takip edebilirsin. Değişiklikler sayfa yenilenince sıfırlanır.
+
 **Kişisel işler ve şirket ekipleri için Türkçe çalışma alanı**
 
 Birden fazla ekiple çalışan biri her şirketin projelerini ayrı tutarken kişisel görevlerine de aynı hesapla ulaşabilir.

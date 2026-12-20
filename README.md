@@ -14,7 +14,7 @@ Dell ve HPE sunucularla çalışıyor, bilgisayar programcılığı okuyorum. Sa
 ### [RXS Systems](https://github.com/EserGultas/EserGultas/blob/main/projeler/rxs-sys.md)
 Kişisel işlerimi ve ekip projelerini ayrı çalışma alanlarında takip etmek için geliştirdiğim uygulama. Her ekip kendi görevlerini, teslim tarihlerini ve işlem geçmişini yönetir.
 
-`Next.js` `TypeScript` `Prisma` `PostgreSQL`　 [Çalışma alanları ve yetkiler](https://github.com/EserGultas/EserGultas/blob/main/projeler/rxs-sys.md)
+`Next.js` `TypeScript` `Prisma` `PostgreSQL`　 [Çalışma alanları ve yetkiler](https://github.com/EserGultas/EserGultas/blob/main/projeler/rxs-sys.md) · [Canlı demo](https://rxs-systems-demo.vercel.app/)
 
 ### [RXS IT Solutions](https://github.com/EserGultas/EserGultas/blob/main/projeler/rxsitsolutions-projects.md)
 BT hizmeti talebinden teklif onayına ve teknik desteğe uzanan süreci yönetir. Müşteri, yönetici ve teknisyen aynı kaydı kendi rollerine uygun ekranlardan takip eder.
