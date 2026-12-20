@@ -2,7 +2,13 @@
 
 Dell ve HPE sunucularla çalışıyor, bilgisayar programcılığı okuyorum. Sahada karşılaştığım sorunlardan yola çıkarak donanım teşhisi, ekip çalışması ve teknik destek için yazılım geliştiriyorum.
 
-**[Kişisel portföyüm](https://eser-portfolio.vercel.app/)**　·　[Web portföyünün kaynak kodu](https://github.com/EserGultas/eser-portfolio)
+## [RXS Portfolio](https://eser-portfolio.vercel.app/)
+
+Sunucu donanımı ve yazılım alanındaki çalışmalarımı bu sitede bir araya getirdim. Projelerimi, saha deneyimlerimi ve teknik notlarımı Türkçe veya İngilizce okuyabilirsin.
+
+**[Portföyü aç](https://eser-portfolio.vercel.app/)** · [Projeler](https://eser-portfolio.vercel.app/projeler) · [Deneyim](https://eser-portfolio.vercel.app/deneyim) · [Notlar](https://eser-portfolio.vercel.app/notlar) · [CV](https://eser-portfolio.vercel.app/cv)
+
+`React` `TypeScript` `Vite` `Tailwind CSS`
 
 ## Seçili projeler
 
