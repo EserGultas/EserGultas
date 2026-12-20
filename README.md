@@ -1,10 +1,27 @@
-# Eser Gültaş
+![Eser Gültaş • Sunucu donanımı ve yazılım](./eser.svg)
 
-IT technician working with Dell and HPE servers in Türkiye. I study computer programming and use Python and SQL to explore questions that come up during hardware maintenance.
+Dell ve HPE sunucularla çalışıyor, bilgisayar programcılığı okuyorum. Sahada karşılaştığım sorunlardan yola çıkarak donanım teşhisi, ekip çalışması ve teknik destek için yazılım geliştiriyorum.
 
-## Projects
+**[Kişisel portföyüm](https://eser-portfolio.vercel.app/)**　·　[Web portföyünün kaynak kodu](https://github.com/EserGultas/eser-portfolio)
 
-- **[Server failure analysis](https://github.com/EserGultas/eser-portfolio/tree/main/projects/server-failure-analysis)** — How useful is a pending-sector alert? I compared 100 synthetic snapshots in SQLite and checked the results with Python tests.
-- **[RxsDiag](https://github.com/EserGultas/eser-portfolio/tree/main/projects/rxsdiag)** — My design for an offline server inventory tool. It shows how to distinguish physical disks from RAID volumes and report missing health data.
+## Seçili projeler
 
-[Portfolio](https://eser-portfolio.vercel.app/) · [Portfolio source](https://github.com/EserGultas/eser-portfolio)
+### [RxsDiag](https://github.com/EserGultas/EserGultas/blob/main/projeler/rxsdiag.md)
+İnternet bağlantısı olmadan sunucu bileşenlerini tarar. Fiziksel disklerin yuvalarını gösterir ve cihaz kimliklerini maskeleyerek paylaşılabilir saha raporları üretir.
+
+`Python` `PySide6` `Linux`　 [Tarama ve raporlama](https://github.com/EserGultas/EserGultas/blob/main/projeler/rxsdiag.md)
+
+### [RXS Systems](https://github.com/EserGultas/EserGultas/blob/main/projeler/rxs-sys.md)
+Kişisel işlerimi ve ekip projelerini ayrı çalışma alanlarında takip etmek için geliştirdiğim uygulama. Her ekip kendi görevlerini, teslim tarihlerini ve işlem geçmişini yönetir.
+
+`Next.js` `TypeScript` `Prisma` `PostgreSQL`　 [Çalışma alanları ve yetkiler](https://github.com/EserGultas/EserGultas/blob/main/projeler/rxs-sys.md)
+
+### [RXS IT Solutions](https://github.com/EserGultas/EserGultas/blob/main/projeler/rxsitsolutions-projects.md)
+BT hizmeti talebinden teklif onayına ve teknik desteğe uzanan süreci yönetir. Müşteri, yönetici ve teknisyen aynı kaydı kendi rollerine uygun ekranlardan takip eder.
+
+`Java` `Spring` `Next.js`　 [Teklif ve destek süreci](https://github.com/EserGultas/EserGultas/blob/main/projeler/rxsitsolutions-projects.md) · [Web arayüzü](https://rxs-it-solutions.vercel.app/)
+
+## Donanım üzerine çalışmalar
+
+- [Disk arızası analizi](https://github.com/EserGultas/eser-portfolio/tree/main/projects/server-failure-analysis) · Bekleyen sektör uyarısı arızayı öngörmede ne kadar yararlı? SQLite ile 100 sentetik kaydı karşılaştırıp sonuçları Python testleriyle kontrol ettim.
+- [RxsDiag tasarım notları](https://github.com/EserGultas/eser-portfolio/tree/main/projects/rxsdiag) · Fiziksel diskleri RAID birimlerinden ayırma ve eksik sağlık verilerini raporlama.
